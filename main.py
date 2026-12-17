@@ -18,14 +18,14 @@ the form a beginner can actually buy. Steps stay to mixing,
 from pathlib import Path
 
 RECIPE = """Original Libre-inspired perfume - one 30 g bottle (not the proprietary formula)
-Need: 30 ml spray bottle, 0.1 g scale, cosmetic-grade oils/accords.
+Need: 30 ml spray bottle and 0.1 g scale; cosmetic-grade oils.
 Top: lavender oil 0.8 g; mandarin oil 0.6 g; blackcurrant bud absolute 0.3 g; petitgrain oil 0.3 g.
-Heart: orange blossom absolute 0.7 g; jasmine absolute 0.4 g; the lavender carries through.
+Heart: orange blossom absolute 0.7 g; jasmine absolute 0.4 g; lavender carries through.
 Base: musk accord 0.5 g; vanilla absolute 0.4 g; cedarwood oil 0.3 g; ambergris accord 0.2 g.
 Perfumer's alcohol: 25.5 g. Total: 30.0 g.
-Mix: put the bottle on the scale, tare between additions, and add base, then heart, then top, then alcohol. Cap and shake 30 seconds.
-Mature: keep in a dark cupboard 14 days, shaking gently once a day in week 1, then rest 2 days before first spray.
-Patch test: put one drop on your inner elbow, wait 24 hours, and do not use it if itching, redness or burning occurs."""
+Mix: bottle on scale, tare between additions; add base, heart, top, then alcohol. Cap, shake 30 seconds.
+Mature: dark cupboard 14 days, shake daily in week 1, rest 2 days.
+Patch test: one drop on inner elbow; wait 24 hours; do not use if itching, redness or burning occurs."""
 
 
 def main() -> None:
